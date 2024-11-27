@@ -37,7 +37,7 @@ Metallics can be tricky - luckily for you, overthinking is my specialty. Therefo
 
 Now we'll get into the tutorial in full! Feel free to use the sidebar on the rightif you are looking for specific info, or take it step-by-step.
 
-🪙 ## 1 - Painting Metal: Quickstart
+## 🪙 1 - Painting Metal: Quickstart
 
 If you prefer videos, I found a decent [tutorial](https://www.youtube.com/watch?v=PhEyd90Z9-o) which touches on many of the ideas written in this quickstart!
 
@@ -81,7 +81,7 @@ If you prefer videos, I found a decent [tutorial](https://www.youtube.com/watch?
 
 * ╰── ➤ Metal has no “diffuse scattering”, the attribute that softens how light looks and makes surfaces appear matte.
 
-🎨 ## 2 - Dockers: Palette - Picking Colours Fast
+## 🎨 2 - Dockers: Palette - Picking Colours Fast
 
 If you just want to get painting, I have a solution! The palette in “[Metallics by Draneria](https://github.com/Draneria/Metallics-by-Draneria_Krita-Brushes/releases/tag/v1.0)". It’s not perfect but they are convenient and tested, and it’s very fast to use.
 
@@ -91,7 +91,7 @@ If you just want to get painting, I have a solution! The palette in “[Metallic
 
 ![a29775107daaa9b168d831c6a99bdd8a13ecddbf](https://github.com/user-attachments/assets/4b019689-efb4-4f08-afac-324d58d07c6e)
 
-🪅 ## 3 - Dockers: Colour Selector - Setting Up
+## 🪅 3 - Dockers: Colour Selector - Setting Up
 
 There’s a lot of options when it comes to your colours!
 
@@ -149,7 +149,7 @@ C ── ✦ **Wide Gamut: How should I set it up?**
 
 Congratulations (ノ゜▽゜)ノ you are now ready to paint to your hearts content!
 
-📀 ## 4 - Dockers: Colour Selector - Picking Colours Manually
+## 📀 4 - Dockers: Colour Selector - Picking Colours Manually
 
 Now everything is (hopefully) sorted out, let’s get into actually picking colours ( ✧≖‿ゝ≖)
 
@@ -167,7 +167,7 @@ As for hue, you’ll need to look at reference and adjust based on your image. H
 
 :bulb: Bonus Tip: Gold is more yellow then you’d expect. In 3D rendering, the base colour is actually #F9E4A4.
 
-🪄  ## 5 - Advanced Technique: Shadow Boosting
+## 🪄 5 - Advanced Technique: Shadow Boosting
 
 Now it is time for a top secret technique; Shadow Boosting! ＼(￣▽￣)／
 
