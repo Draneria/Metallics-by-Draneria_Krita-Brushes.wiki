@@ -1,7 +1,7 @@
 ## Home
-✨ [Introduction](./Home)
-🔍 [FAQ](./Home#faq)
-🎨 [Design Philosophy](./Home#design-philosophy)
+- ✨ [Introduction](./Home)
+- 🔍 [FAQ](./Home#faq)
+- 🎨 [Design Philosophy](./Home#design-philosophy)
 
 ## Tutorials: Mastering Colours
 - 🌙 [Introduction](./Tutorials/Mastering-Colours/Introduction)
